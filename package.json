@@ -1,0 +1,13 @@
+{
+  "name": "dualsplit-apex-crypto",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "test": "node --test",
+    "observe": "node bot/runner.mjs --observe",
+    "live": "node bot/runner.mjs --live"
+  }
+}
